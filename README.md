@@ -29,7 +29,7 @@ flowchart LR
     api -->|"SQL"| db
 ```
 
-Built with Next.js 16, React 19, TypeScript and MySQL 8.
+Built with Next.js, React, TypeScript and MySQL 8.
 
 ## Data model
 
