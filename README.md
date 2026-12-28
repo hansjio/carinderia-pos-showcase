@@ -163,9 +163,23 @@ Taken from a demo build on 2026-12-28, running on made-up data.
 | ![Stock audit](screenshots/audit.jpg)<br>Stock audit | ![Daily sales report](screenshots/reports.jpg)<br>Daily sales report |
 | ![Sales trends](screenshots/analytics.jpg)<br>Sales trends | ![Users and roles](screenshots/users.jpg)<br>Users and roles |
 
+## Later addition: sales assistant
+
+I later added this to my own demo build. It isn't part of the client's app.
+
+An admin can ask a question like "Which branch sold the most in the last 7 days?" in English or Tagalog, and gets an English answer with the data behind it.
+
+![Sales assistant answering a question, with the data it used](screenshots/sales-assistant.jpg)
+
+- **It never writes SQL.** A language model on the same computer (Qwen2.5 7B through Ollama) picks one of three read-only reports, and the server runs the query.
+- **It can't reach another branch.** The branch limit comes from the login, not from the model.
+- **It has to read the data first.** Otherwise the answer is replaced with a refusal, and any number that isn't in the data is flagged.
+
+It answered 13 of 13 test questions as expected. The set is small, and the wording was adjusted on those same questions, so expect some misses on new ones. It was built by directing AI coding agents.
+
 ## What I'd do differently
 
-- **Add automated tests.** The project has none, so mistakes only show up when someone uses the app.
+- **Add automated tests.** The original app has none, so mistakes only show up when someone uses the app.
 - **Keep one source of truth for the database.** Some code and the database structure drifted apart as features changed. In this demo build, combo sales and cancelling a transfer fail because of it.
 
 ## Use
