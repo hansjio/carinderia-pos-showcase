@@ -163,9 +163,9 @@ Taken from a demo build on 2026-12-28, running on made-up data.
 | ![Stock audit](screenshots/audit.jpg)<br>Stock audit | ![Daily sales report](screenshots/reports.jpg)<br>Daily sales report |
 | ![Sales trends](screenshots/analytics.jpg)<br>Sales trends | ![Users and roles](screenshots/users.jpg)<br>Users and roles |
 
-## Later addition: sales assistant
+## Sales assistant
 
-I later added this to my own demo build. It isn't part of the client's app.
+Built for the demo version. It was never in the client's production app.
 
 An admin can ask a question like "Which branch sold the most in the last 7 days?" in English or Tagalog, and gets an English answer with the data behind it.
 
